@@ -1,131 +1,108 @@
 # AI-Engineer-Road-Map
 
-Program documents for **AI-Powered Software & Product Development**, a project-driven software product engineering program by Ghanshyam Kumar Mahato.
+Course materials for **AI-Powered Software & Product Development**, a project-driven software
+product engineering program by Ghanshyam Kumar Mahato.
 
-Learners research a real problem, get a proposal approved, and then build, test, deploy and defend a working MVP or validated prototype, using AI-assisted engineering across the whole lifecycle. The problem decides the solution, and the solution decides the technology.
+Learners start on day 1 with the scope of a real product. They follow the whole lifecycle on
+that one project: research, proposal, requirements, architecture, build, test, deploy, and a
+final demo and technical defense. AI tools help at every step, and the learner checks and
+answers for everything the AI produces. The problem decides the solution, and the solution
+decides the technology.
 
-## Program at a glance
+## Schedule
 
 | Item | Detail |
 |---|---|
-| Guided duration | 90 hours across 45 training days (about 2.5 months, ~2 hours per day) |
-| Independent project work | About 60 to 100 extra hours, depending on project complexity |
-| Fee | Rs. 85,000 standard, Rs. 70,000 discounted or pilot |
+| Length | 6 weeks |
+| Sessions | 4 days a week, 4 hours a day: 24 sessions, 96 guided hours |
+| Course modules | 90 hours, the 10 modules of the course design, plus 2 h for Gate 3 fixes |
+| Spare time | 4 hours in week 6 for rehearsal and the final demos and vivas |
+| Independent project work | About 60–100 extra hours in total, about 10–17 hours a week |
 | Format | Instructor-led, project-driven, individual or small team |
-| Final outcome | Approved working MVP or prototype, engineering evidence and a live technical defense (viva) |
-| Pilot audience | CS/IT students, recent graduates and junior developers with basic programming knowledge |
-| Pilot cohort | 10 to 12 participants, about 1 mentor per 8 to 10 learners |
+| Final outcome | An approved working MVP or prototype, the evidence behind it, and a live technical defense (viva) |
 
-## Documents
+> **Note:** the course design document still describes 45 training days of 2 hours. This
+> repository uses the 6-week schedule above. The modules, gates, assessment and evidence are
+> the same.
 
-| File | What it is | Status |
-|---|---|---|
-| [Final_Course_Design_AI_Powered_Software_Product_Engineering.docx](Final_Course_Design_AI_Powered_Software_Product_Engineering.docx) | Full course design and program specification: aims, gates, curriculum, 45-day plan, assessment, deliverables, responsible AI and IP rules | Final (current) |
-| [Final_Business_Proposal_AI_Powered_Software_Product_Engineering.docx](Final_Business_Proposal_AI_Powered_Software_Product_Engineering.docx) | Business case for a controlled pilot: market, offering model, pilot commercials, success thresholds, risks and scale strategy | Final (current) |
-| [AI_Powered_Project_Driven_Software_Product_Development_Training_Updated.docx](AI_Powered_Project_Driven_Software_Product_Development_Training_Updated.docx) | Earlier course outline with the original module hours, toolkit and pricing of tools and infrastructure | Earlier draft, superseded by the Final course design |
-| [Training_Proposal.docx](Training_Proposal.docx) | Short stakeholder business proposal asking for approval in principle | Earlier draft, superseded by the Final business proposal |
-| [ROADMAP.md](ROADMAP.md) | Learner roadmap: the course's stages, gates and evidence packs as a step-by-step path with checklists, plus a proposed AI engineering track for Tier C projects | Draft, follows the Final course design |
+## Weekly plan
 
-Start with the two **Final** documents. The earlier drafts are kept for history. Learners can follow the [roadmap](ROADMAP.md).
+| Week | Folder | Modules | Ends with |
+|---|---|---|---|
+| 1 | [week-1-product-scope-and-proposal](weeks/week-1-product-scope-and-proposal/) | 1, 2, 3, 4 (start) | **Gate 1** — problem approved; proposal presented |
+| 2 | [week-2-requirements-and-architecture](weeks/week-2-requirements-and-architecture/) | 4, 5, 6 (start) | **Gate 2** — solution approved |
+| 3 | [week-3-ai-engineering-and-first-slice](weeks/week-3-ai-engineering-and-first-slice/) | 6, 7 | First vertical slice working |
+| 4 | [week-4-core-build](weeks/week-4-core-build/) | 7 | Integration milestone I |
+| 5 | [week-5-complete-test-deploy](weeks/week-5-complete-test-deploy/) | 7, 8, 9 | Scope frozen; tested; first deployment |
+| 6 | [week-6-release-and-defense](weeks/week-6-release-and-defense/) | 9, 10 | **Gate 3** — release approved; demo and viva |
 
-## Engineering principles
+Each week folder has a `README.md` with the sessions, the course content, **trainer tasks**,
+**learner tasks**, the evidence due and the gate checklist. It also holds templates for the
+evidence learners hand in that week.
 
-- **Core rule:** Understand → Inspect → Analyze → Plan → Design → Implement → Test → Validate → Document → Report.
-- Correctness before novelty, and evidence over claims.
-- Appropriate technology over maximum technology.
-- Security, data integrity and privacy are part of engineering, not a last step.
-- AI output is evidence to review, not proof of correctness.
-- Scope changes are explicit, reviewed and approved.
-
-Three outcome pillars: **Product Thinking**, **Engineering Capability** and **AI-Augmented Engineering**.
+**The rule for every week:** Understand → Inspect → Analyze → Plan → Design → Implement →
+Test → Validate → Document → Report.
 
 ## Approval gates
 
-| Gate | Evidence required |
-|---|---|
-| 1. Problem approval | Problem statement, target users, research findings, existing solutions, identified gap |
-| 2. Solution approval | Proposal, MVP scope (Must / Should / Could / Out of scope), PRD, architecture, stack rationale, risks, timeline |
-| 3. Release approval | Working MVP, tests, security and config evidence, deployment or package, documentation, demo readiness |
-
-## Curriculum (final design, 90 hours)
-
-| # | Module | Hours |
+| Gate | When | Evidence required |
 |---|---|---|
-| 1 | Modern Software & AI Development Fundamentals | 4 |
-| 2 | Problem Discovery & Research | 6 |
-| 3 | Project Proposal Development & Approval | 4 |
-| 4 | Product Design & Requirements | 8 |
-| 5 | System Design & Technology Selection | 8 |
-| 6 | AI-Assisted Engineering Methods | 8 |
-| 7 | Project Implementation | 30 |
-| 8 | Testing, Security & Quality | 8 |
-| 9 | Deployment, DevOps & Operations | 6 |
-| 10 | Finalization, Documentation & Technical Defense | 8 |
-| | **Total** | **90** |
+| 1. Problem approval | Week 1, day 3 | Problem statement, target users, research findings, existing solutions, identified gap |
+| 2. Solution approval | Week 2, day 8 | Proposal, MVP scope (Must / Should / Could / Out of scope), PRD, architecture, stack rationale, risks, timeline |
+| 3. Release approval | Week 6, day 21 | Working MVP, tests, security and config evidence, deployment or package, documentation, demo readiness |
 
-## Project complexity tiers
-
-| Tier | Typical project | Guidance |
-|---|---|---|
-| A. Standard | CRUD web or mobile workflow, simple data model, few integrations | Less experienced learners, individual projects |
-| B. Integrated | Auth, API integrations, role-based workflows, richer data and deployment | Prepared learners or small teams |
-| C. Advanced | RAG, AI/ML, IoT, complex integrations, enterprise constraints | Only when capability, data, time and mentoring allow |
-
-## Reference architectures
-
-| Project type | Reference pattern |
-|---|---|
-| Web business system | React/Next.js + Node.js/FastAPI + PostgreSQL |
-| Mobile service app | React Native/Expo + API backend + PostgreSQL |
-| API / backend product | FastAPI or Node.js/Express + database + OpenAPI + auth |
-| RAG / knowledge assistant | Python/FastAPI + embeddings + pgvector + LLM + grounding and evaluation |
-| Automation / workflow | APIs + webhooks + workflow logic + database + optional AI |
-| Analytics dashboard | Web UI + backend/API + SQL or analytics source |
-| Recommendation / ML | Python/ML + data pipeline + API + app interface |
-| Enterprise internal tool | Web UI + database + role-based access + integrations |
-| IoT-connected system | Device/API integration + backend + data store + monitoring dashboard |
-
-Learners may deviate from these when the approved requirements justify it.
+No large build starts before Gate 2. Any scope change after a gate must be written down and
+agreed.
 
 ## Assessment
 
-| Component | Weight |
-|---|---|
-| Research & Problem Validation | 10% |
-| Project Proposal & Approval | 10% |
-| Product Requirements & Architecture | 15% |
-| AI-Assisted Engineering Practice | 10% |
-| Project Implementation | 35% |
-| Testing, Security & Deployment | 10% |
-| Final Documentation, Demo & Defense | 10% |
+| Component | Weight | Week |
+|---|---|---|
+| Research & problem validation | 10% | 1 |
+| Project proposal & approval | 10% | 1 |
+| Product requirements & architecture | 15% | 2 |
+| AI-assisted engineering practice | 10% | 3–6 |
+| Project implementation | 35% | 3–5 |
+| Testing, security & deployment | 10% | 5–6 |
+| Final documentation, demo & defense | 10% | 6 |
 
-Certification also requires a recommended 60% overall, at least 50% in implementation, no unresolved critical security issue, a submitted repository and evidence package, a live demo and a passed viva.
+To be certified, learners also need (recommended baselines):
+- at least 60% overall and at least 50% in implementation
+- every critical requirement built, or formally de-scoped
+- no unresolved critical security issue
+- the repository and the evidence submitted
+- a live demo and a passed viva
 
-## Learner deliverables (eight evidence packs)
+## Evidence packs
 
-1. Research Pack
-2. Approved Proposal Pack
-3. Product Requirements Pack
-4. Architecture Pack
-5. Implementation Pack
-6. Quality Pack
-7. Deployment & Operations Pack
-8. Final Delivery Pack
+| # | Pack | Due |
+|---|---|---|
+| 1 | Research Pack | Week 1 |
+| 2 | Approved Proposal Pack | Week 1 (approved in week 2) |
+| 3 | Product Requirements Pack | Week 2 |
+| 4 | Architecture Pack | Week 2 |
+| 5 | Implementation Pack | Week 5 |
+| 6 | Quality Pack | Week 5 |
+| 7 | Deployment & Operations Pack | Week 6 |
+| 8 | Final Delivery Pack | Week 6 |
 
-## Pilot success thresholds (proposed)
+## Repository layout
 
-| Metric | Target |
-|---|---|
-| Paid enrollment | At least 10 |
-| Completion rate | At least 80% |
-| Reach approved scope and architecture | At least 90% |
-| Working MVP or validated prototype | At least 75% |
-| Meet project quality standard | At least 70% |
-| Participant satisfaction | At least 4.0 / 5.0 |
-| Critical unresolved security issues | 0 at certification |
-| Repeat, referral or partnership interest | At least 30% |
+```
+README.md                  this overview
+course/
+  course-design.docx       the final course design and program specification (source of truth)
+  toolkit.md               technology toolkit and reference architectures
+weeks/
+  week-1-…/ to week-6-…/   weekly plan, tasks and templates
+business/
+  README.md                fees, pilot targets and revenue (not course content)
+  business-proposal.docx   the final business proposal for the pilot
+archive/                   earlier drafts, kept for history only; do not teach from them
+```
 
-Indicative pilot revenue at Rs. 70,000 per seat: Rs. 700,000 (10 seats), Rs. 840,000 (12 seats), Rs. 1,050,000 (15 seats). Costs and break-even must be approved before enrollment opens.
+If anything in this repository disagrees with `course/course-design.docx`, the course design
+wins, except for the schedule, which is the 6-week plan above.
 
 ## Author
 
