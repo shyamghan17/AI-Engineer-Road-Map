@@ -21,10 +21,6 @@ decides the technology.
 | Format | Instructor-led, project-driven, individual or small team |
 | Final outcome | An approved working MVP or prototype, the evidence behind it, and a live technical defense (viva) |
 
-> **Note:** the course design document still describes 45 training days of 2 hours. This
-> repository uses the 6-week schedule above. The modules, gates, assessment and evidence are
-> the same.
-
 ## Weekly plan
 
 | Week | Folder | Modules | Ends with |
@@ -102,7 +98,7 @@ archive/                   earlier drafts, kept for history only; do not teach f
 ```
 
 If anything in this repository disagrees with `course/course-design.docx`, the course design
-wins, except for the schedule, which is the 6-week plan above.
+wins.
 
 ## Author
 
