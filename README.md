@@ -24,8 +24,9 @@ Learners research a real problem, get a proposal approved, and then build, test,
 | [Final_Business_Proposal_AI_Powered_Software_Product_Engineering.docx](Final_Business_Proposal_AI_Powered_Software_Product_Engineering.docx) | Business case for a controlled pilot: market, offering model, pilot commercials, success thresholds, risks and scale strategy | Final (current) |
 | [AI_Powered_Project_Driven_Software_Product_Development_Training_Updated.docx](AI_Powered_Project_Driven_Software_Product_Development_Training_Updated.docx) | Earlier course outline with the original module hours, toolkit and pricing of tools and infrastructure | Earlier draft, superseded by the Final course design |
 | [Training_Proposal.docx](Training_Proposal.docx) | Short stakeholder business proposal asking for approval in principle | Earlier draft, superseded by the Final business proposal |
+| [ROADMAP.md](ROADMAP.md) | Learner roadmap: the course's stages, gates and evidence packs as a step-by-step path with checklists, plus a proposed AI engineering track for Tier C projects | Draft, follows the Final course design |
 
-Start with the two **Final** documents. The earlier drafts are kept for history.
+Start with the two **Final** documents. The earlier drafts are kept for history. Learners can follow the [roadmap](ROADMAP.md).
 
 ## Engineering principles
 
